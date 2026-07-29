@@ -1,0 +1,9 @@
+# Mengabaikan folder environment dan cache
+__pycache__/
+*.pyc
+env/
+venv/
+
+# MENGABAIKAN FILE SECRET AGAR TIDAK BOCOR KE GITHUB
+.streamlit/secrets.toml
+.env
